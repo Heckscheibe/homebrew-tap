@@ -1,7 +1,7 @@
 cask "simple-simulator-manager" do
-  version "1.5.0"
+  version "1.6.0"
   auto_updates true
-  sha256 "06f33aa300570140e22028e51d41615fe8b662b8af3d59895049230ac68c7c36"
+  sha256 "26c4d9a39e887067411db002d7e9cf48bba76e4e7c747bcf188e1826bbfeb27c"
 
   url "https://github.com/Heckscheibe/SimpleSimulatorManager/releases/download/v#{version}/SimulatorManager-#{version}.zip"
   name "Simple Simulator Manager"
